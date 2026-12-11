@@ -1,595 +1,487 @@
 [
   {
-    "symbol": "ITBEES",
-    "ltp": 39.16,
-    "change": 1.37,
-    "turnover_cr": 97.82,
-    "surge_score": 1.74,
-    "trend_9months": [
-      {
-        "block": 1,
-        "turnover_cr": 58.7,
-        "price": 36.27
-      },
-      {
-        "block": 2,
-        "turnover_cr": 68.6,
-        "price": 35.68
-      },
-      {
-        "block": 3,
-        "turnover_cr": 34.9,
-        "price": 31.61
-      },
-      {
-        "block": 4,
-        "turnover_cr": 32.2,
-        "price": 33.51
-      },
-      {
-        "block": 5,
-        "turnover_cr": 56.8,
-        "price": 34.18
-      },
-      {
-        "block": 6,
-        "turnover_cr": 71.2,
-        "price": 30.93
-      },
-      {
-        "block": 7,
-        "turnover_cr": 75.5,
-        "price": 31.71
-      },
-      {
-        "block": 8,
-        "turnover_cr": 44.7,
-        "price": 31.91
-      },
-      {
-        "block": 9,
-        "turnover_cr": 62.8,
-        "price": 33.85
-      }
-    ]
-  },
-  {
     "symbol": "PSUBNKBEES",
-    "ltp": 109.01,
-    "change": 0.81,
-    "turnover_cr": 25.86,
-    "surge_score": 0.96,
+    "ltp": 109.47,
+    "change": 0.42,
+    "turnover_cr": 35.65,
+    "surge_score": 1.32,
     "trend_9months": [
       {
         "block": 1,
-        "turnover_cr": 37.0,
-        "price": 106.73
-      },
-      {
-        "block": 2,
-        "turnover_cr": 24.0,
-        "price": 93.15
-      },
-      {
-        "block": 3,
-        "turnover_cr": 12.5,
-        "price": 90.74
-      },
-      {
-        "block": 4,
-        "turnover_cr": 13.5,
-        "price": 94.66
-      },
-      {
-        "block": 5,
-        "turnover_cr": 25.7,
-        "price": 95.46
-      },
-      {
-        "block": 6,
-        "turnover_cr": 28.4,
-        "price": 94.25
-      },
-      {
-        "block": 7,
-        "turnover_cr": 31.6,
-        "price": 94.14
-      },
-      {
-        "block": 8,
-        "turnover_cr": 30.5,
-        "price": 91.77
-      },
-      {
-        "block": 9,
-        "turnover_cr": 40.5,
-        "price": 96.53
-      }
-    ]
-  },
-  {
-    "symbol": "JUNIORBEES",
-    "ltp": 796.19,
-    "change": -0.11,
-    "turnover_cr": 29.93,
-    "surge_score": 0.93,
-    "trend_9months": [
-      {
-        "block": 1,
-        "turnover_cr": 29.2,
-        "price": 790.24
-      },
-      {
-        "block": 2,
-        "turnover_cr": 27.6,
-        "price": 748.31
-      },
-      {
-        "block": 3,
-        "turnover_cr": 30.6,
-        "price": 759.37
-      },
-      {
-        "block": 4,
-        "turnover_cr": 26.9,
-        "price": 790.61
-      },
-      {
-        "block": 5,
-        "turnover_cr": 32.0,
-        "price": 797.79
-      },
-      {
-        "block": 6,
-        "turnover_cr": 30.8,
-        "price": 778.31
-      },
-      {
-        "block": 7,
-        "turnover_cr": 34.3,
-        "price": 765.01
-      },
-      {
-        "block": 8,
-        "turnover_cr": 30.5,
-        "price": 756.74
-      },
-      {
-        "block": 9,
-        "turnover_cr": 49.2,
-        "price": 731.39
-      }
-    ]
-  },
-  {
-    "symbol": "HDFCSILVER",
-    "ltp": 148.52,
-    "change": -0.91,
-    "turnover_cr": 69.62,
-    "surge_score": 0.81,
-    "trend_9months": [
-      {
-        "block": 1,
-        "turnover_cr": 94.0,
-        "price": 150.77
-      },
-      {
-        "block": 2,
-        "turnover_cr": 64.2,
-        "price": 183.0
-      },
-      {
-        "block": 3,
-        "turnover_cr": 53.1,
-        "price": 212.46
-      },
-      {
-        "block": 4,
-        "turnover_cr": 82.7,
-        "price": 222.87
-      },
-      {
-        "block": 5,
-        "turnover_cr": 55.6,
-        "price": 214.83
-      },
-      {
-        "block": 6,
-        "turnover_cr": 85.3,
-        "price": 211.17
-      },
-      {
-        "block": 7,
-        "turnover_cr": 115.0,
-        "price": 234.21
-      },
-      {
-        "block": 8,
-        "turnover_cr": 123.7,
-        "price": 246.72
-      },
-      {
-        "block": 9,
-        "turnover_cr": 99.5,
-        "price": 228.35
-      }
-    ]
-  },
-  {
-    "symbol": "GOLDBEES",
-    "ltp": 105.57,
-    "change": -0.07,
-    "turnover_cr": 296.06,
-    "surge_score": 0.79,
-    "trend_9months": [
-      {
-        "block": 1,
-        "turnover_cr": 643.3,
-        "price": 105.13
-      },
-      {
-        "block": 2,
-        "turnover_cr": 351.3,
-        "price": 116.83
-      },
-      {
-        "block": 3,
-        "turnover_cr": 246.5,
-        "price": 122.5
-      },
-      {
-        "block": 4,
-        "turnover_cr": 374.4,
-        "price": 127.55
-      },
-      {
-        "block": 5,
-        "turnover_cr": 254.9,
-        "price": 121.44
-      },
-      {
-        "block": 6,
-        "turnover_cr": 299.1,
-        "price": 117.13
-      },
-      {
-        "block": 7,
-        "turnover_cr": 318.4,
-        "price": 124.06
-      },
-      {
-        "block": 8,
-        "turnover_cr": 396.9,
-        "price": 127.29
-      },
-      {
-        "block": 9,
-        "turnover_cr": 475.0,
-        "price": 123.58
-      }
-    ]
-  },
-  {
-    "symbol": "NIFTYBEES",
-    "ltp": 296.03,
-    "change": -0.09,
-    "turnover_cr": 159.08,
-    "surge_score": 0.72,
-    "trend_9months": [
-      {
-        "block": 1,
-        "turnover_cr": 262.1,
-        "price": 292.21
-      },
-      {
-        "block": 2,
-        "turnover_cr": 271.5,
-        "price": 267.79
-      },
-      {
-        "block": 3,
-        "turnover_cr": 215.2,
-        "price": 260.53
-      },
-      {
-        "block": 4,
-        "turnover_cr": 152.6,
-        "price": 272.08
-      },
-      {
-        "block": 5,
-        "turnover_cr": 153.7,
-        "price": 277.11
-      },
-      {
-        "block": 6,
-        "turnover_cr": 172.8,
-        "price": 274.24
-      },
-      {
-        "block": 7,
-        "turnover_cr": 213.7,
-        "price": 268.31
-      },
-      {
-        "block": 8,
-        "turnover_cr": 232.3,
-        "price": 270.23
-      },
-      {
-        "block": 9,
-        "turnover_cr": 321.8,
-        "price": 270.16
-      }
-    ]
-  },
-  {
-    "symbol": "PHARMABEES",
-    "ltp": 31.24,
-    "change": 0.13,
-    "turnover_cr": 11.57,
-    "surge_score": 0.7,
-    "trend_9months": [
-      {
-        "block": 1,
-        "turnover_cr": 17.2,
-        "price": 29.86
-      },
-      {
-        "block": 2,
-        "turnover_cr": 15.3,
-        "price": 27.5
-      },
-      {
-        "block": 3,
-        "turnover_cr": 12.8,
-        "price": 27.26
-      },
-      {
-        "block": 4,
-        "turnover_cr": 10.7,
-        "price": 27.35
-      },
-      {
-        "block": 5,
-        "turnover_cr": 12.0,
-        "price": 27.11
-      },
-      {
-        "block": 6,
-        "turnover_cr": 16.7,
-        "price": 26.32
-      },
-      {
-        "block": 7,
-        "turnover_cr": 17.7,
-        "price": 25.0
-      },
-      {
-        "block": 8,
-        "turnover_cr": 28.0,
-        "price": 24.89
-      },
-      {
-        "block": 9,
-        "turnover_cr": 18.9,
-        "price": 22.98
-      }
-    ]
-  },
-  {
-    "symbol": "SILVERBEES",
-    "ltp": 148.24,
-    "change": -0.91,
-    "turnover_cr": 414.56,
-    "surge_score": 0.67,
-    "trend_9months": [
-      {
-        "block": 1,
-        "turnover_cr": 912.3,
-        "price": 150.65
-      },
-      {
-        "block": 2,
-        "turnover_cr": 468.2,
-        "price": 183.02
-      },
-      {
-        "block": 3,
-        "turnover_cr": 344.5,
-        "price": 212.56
-      },
-      {
-        "block": 4,
-        "turnover_cr": 513.0,
-        "price": 222.95
-      },
-      {
-        "block": 5,
-        "turnover_cr": 494.7,
-        "price": 214.78
-      },
-      {
-        "block": 6,
-        "turnover_cr": 617.2,
-        "price": 211.03
-      },
-      {
-        "block": 7,
-        "turnover_cr": 658.3,
-        "price": 234.16
-      },
-      {
-        "block": 8,
-        "turnover_cr": 879.2,
-        "price": 246.63
-      },
-      {
-        "block": 9,
-        "turnover_cr": 723.2,
-        "price": 228.22
-      }
-    ]
-  },
-  {
-    "symbol": "BANKBEES",
-    "ltp": 665.33,
-    "change": -0.1,
-    "turnover_cr": 36.57,
-    "surge_score": 0.64,
-    "trend_9months": [
-      {
-        "block": 1,
-        "turnover_cr": 69.6,
-        "price": 654.43
-      },
-      {
-        "block": 2,
-        "turnover_cr": 52.3,
-        "price": 580.75
-      },
-      {
-        "block": 3,
         "turnover_cr": 35.9,
-        "price": 572.98
+        "price": 107.01
+      },
+      {
+        "block": 2,
+        "turnover_cr": 25.5,
+        "price": 93.85
+      },
+      {
+        "block": 3,
+        "turnover_cr": 12.9,
+        "price": 90.62
       },
       {
         "block": 4,
-        "turnover_cr": 34.9,
-        "price": 591.76
+        "turnover_cr": 13.8,
+        "price": 94.46
       },
       {
         "block": 5,
-        "turnover_cr": 34.6,
-        "price": 594.42
+        "turnover_cr": 25.4,
+        "price": 95.62
       },
       {
         "block": 6,
-        "turnover_cr": 60.7,
-        "price": 598.67
+        "turnover_cr": 27.1,
+        "price": 94.07
       },
       {
         "block": 7,
-        "turnover_cr": 75.8,
-        "price": 576.78
+        "turnover_cr": 32.9,
+        "price": 94.35
       },
       {
         "block": 8,
-        "turnover_cr": 68.5,
-        "price": 562.3
+        "turnover_cr": 29.8,
+        "price": 91.65
       },
       {
         "block": 9,
-        "turnover_cr": 79.3,
-        "price": 570.11
+        "turnover_cr": 40.4,
+        "price": 96.73
       }
     ]
   },
   {
     "symbol": "HDFCGOLD",
-    "ltp": 109.16,
-    "change": -0.04,
-    "turnover_cr": 34.31,
-    "surge_score": 0.64,
+    "ltp": 109.0,
+    "change": -0.15,
+    "turnover_cr": 51.05,
+    "surge_score": 0.96,
     "trend_9months": [
       {
         "block": 1,
-        "turnover_cr": 72.6,
-        "price": 108.59
+        "turnover_cr": 72.2,
+        "price": 108.21
       },
       {
         "block": 2,
-        "turnover_cr": 37.2,
-        "price": 120.76
+        "turnover_cr": 38.5,
+        "price": 120.39
       },
       {
         "block": 3,
-        "turnover_cr": 56.7,
-        "price": 126.67
+        "turnover_cr": 56.2,
+        "price": 126.43
       },
       {
         "block": 4,
-        "turnover_cr": 53.7,
-        "price": 131.87
+        "turnover_cr": 53.5,
+        "price": 131.65
       },
       {
         "block": 5,
-        "turnover_cr": 30.0,
-        "price": 125.5
+        "turnover_cr": 31.3,
+        "price": 126.02
       },
       {
         "block": 6,
-        "turnover_cr": 41.2,
-        "price": 121.02
+        "turnover_cr": 37.0,
+        "price": 121.23
       },
       {
         "block": 7,
-        "turnover_cr": 53.0,
-        "price": 128.21
+        "turnover_cr": 56.5,
+        "price": 127.47
       },
       {
         "block": 8,
         "turnover_cr": 63.5,
-        "price": 131.49
+        "price": 131.78
       },
       {
         "block": 9,
-        "turnover_cr": 74.9,
-        "price": 127.64
+        "turnover_cr": 71.5,
+        "price": 127.79
       }
     ]
   },
   {
-    "symbol": "MID150BEES",
-    "ltp": 237.9,
-    "change": 0.05,
-    "turnover_cr": 11.45,
-    "surge_score": 0.58,
+    "symbol": "GOLDBEES",
+    "ltp": 105.45,
+    "change": -0.11,
+    "turnover_cr": 340.59,
+    "surge_score": 0.92,
     "trend_9months": [
       {
         "block": 1,
-        "turnover_cr": 16.0,
-        "price": 235.28
+        "turnover_cr": 629.7,
+        "price": 104.77
       },
       {
         "block": 2,
-        "turnover_cr": 19.9,
-        "price": 223.13
+        "turnover_cr": 370.7,
+        "price": 116.47
       },
       {
         "block": 3,
-        "turnover_cr": 18.5,
-        "price": 228.79
+        "turnover_cr": 243.7,
+        "price": 122.27
       },
       {
         "block": 4,
-        "turnover_cr": 16.8,
-        "price": 239.62
+        "turnover_cr": 365.0,
+        "price": 127.33
       },
       {
         "block": 5,
-        "turnover_cr": 23.1,
-        "price": 240.52
+        "turnover_cr": 269.9,
+        "price": 121.95
       },
       {
         "block": 6,
-        "turnover_cr": 15.6,
-        "price": 237.09
+        "turnover_cr": 272.5,
+        "price": 117.32
       },
       {
         "block": 7,
-        "turnover_cr": 21.1,
-        "price": 232.22
+        "turnover_cr": 343.4,
+        "price": 123.35
       },
       {
         "block": 8,
-        "turnover_cr": 22.1,
-        "price": 231.37
+        "turnover_cr": 385.9,
+        "price": 127.57
       },
       {
         "block": 9,
-        "turnover_cr": 25.5,
-        "price": 220.91
+        "turnover_cr": 460.8,
+        "price": 123.72
+      }
+    ]
+  },
+  {
+    "symbol": "SILVERBEES",
+    "ltp": 148.18,
+    "change": -0.04,
+    "turnover_cr": 412.99,
+    "surge_score": 0.67,
+    "trend_9months": [
+      {
+        "block": 1,
+        "turnover_cr": 898.8,
+        "price": 149.49
+      },
+      {
+        "block": 2,
+        "turnover_cr": 460.6,
+        "price": 181.71
+      },
+      {
+        "block": 3,
+        "turnover_cr": 372.0,
+        "price": 211.61
+      },
+      {
+        "block": 4,
+        "turnover_cr": 486.5,
+        "price": 222.51
+      },
+      {
+        "block": 5,
+        "turnover_cr": 513.8,
+        "price": 215.5
+      },
+      {
+        "block": 6,
+        "turnover_cr": 554.4,
+        "price": 211.25
+      },
+      {
+        "block": 7,
+        "turnover_cr": 720.8,
+        "price": 232.0
+      },
+      {
+        "block": 8,
+        "turnover_cr": 880.1,
+        "price": 247.75
+      },
+      {
+        "block": 9,
+        "turnover_cr": 690.1,
+        "price": 228.79
+      }
+    ]
+  },
+  {
+    "symbol": "HDFCSILVER",
+    "ltp": 148.5,
+    "change": -0.01,
+    "turnover_cr": 55.85,
+    "surge_score": 0.65,
+    "trend_9months": [
+      {
+        "block": 1,
+        "turnover_cr": 93.5,
+        "price": 149.62
+      },
+      {
+        "block": 2,
+        "turnover_cr": 60.9,
+        "price": 181.7
+      },
+      {
+        "block": 3,
+        "turnover_cr": 57.2,
+        "price": 211.5
+      },
+      {
+        "block": 4,
+        "turnover_cr": 77.8,
+        "price": 222.41
+      },
+      {
+        "block": 5,
+        "turnover_cr": 61.2,
+        "price": 215.56
+      },
+      {
+        "block": 6,
+        "turnover_cr": 73.2,
+        "price": 211.4
+      },
+      {
+        "block": 7,
+        "turnover_cr": 125.1,
+        "price": 232.04
+      },
+      {
+        "block": 8,
+        "turnover_cr": 125.6,
+        "price": 247.82
+      },
+      {
+        "block": 9,
+        "turnover_cr": 94.2,
+        "price": 228.94
+      }
+    ]
+  },
+  {
+    "symbol": "NIFTYBEES",
+    "ltp": 294.05,
+    "change": -0.67,
+    "turnover_cr": 139.07,
+    "surge_score": 0.63,
+    "trend_9months": [
+      {
+        "block": 1,
+        "turnover_cr": 254.9,
+        "price": 292.51
+      },
+      {
+        "block": 2,
+        "turnover_cr": 273.1,
+        "price": 269.12
+      },
+      {
+        "block": 3,
+        "turnover_cr": 221.5,
+        "price": 260.31
+      },
+      {
+        "block": 4,
+        "turnover_cr": 153.8,
+        "price": 271.55
+      },
+      {
+        "block": 5,
+        "turnover_cr": 152.0,
+        "price": 277.34
+      },
+      {
+        "block": 6,
+        "turnover_cr": 167.7,
+        "price": 274.16
+      },
+      {
+        "block": 7,
+        "turnover_cr": 219.9,
+        "price": 268.44
+      },
+      {
+        "block": 8,
+        "turnover_cr": 224.4,
+        "price": 270.18
+      },
+      {
+        "block": 9,
+        "turnover_cr": 306.5,
+        "price": 270.88
+      }
+    ]
+  },
+  {
+    "symbol": "ITBEES",
+    "ltp": 38.52,
+    "change": -1.63,
+    "turnover_cr": 35.2,
+    "surge_score": 0.63,
+    "trend_9months": [
+      {
+        "block": 1,
+        "turnover_cr": 58.1,
+        "price": 36.41
+      },
+      {
+        "block": 2,
+        "turnover_cr": 66.7,
+        "price": 35.77
+      },
+      {
+        "block": 3,
+        "turnover_cr": 37.7,
+        "price": 31.69
+      },
+      {
+        "block": 4,
+        "turnover_cr": 32.3,
+        "price": 33.42
+      },
+      {
+        "block": 5,
+        "turnover_cr": 56.6,
+        "price": 34.29
+      },
+      {
+        "block": 6,
+        "turnover_cr": 70.5,
+        "price": 31.0
+      },
+      {
+        "block": 7,
+        "turnover_cr": 76.6,
+        "price": 31.62
+      },
+      {
+        "block": 8,
+        "turnover_cr": 44.0,
+        "price": 31.9
+      },
+      {
+        "block": 9,
+        "turnover_cr": 60.8,
+        "price": 33.8
+      }
+    ]
+  },
+  {
+    "symbol": "JUNIORBEES",
+    "ltp": 794.93,
+    "change": -0.16,
+    "turnover_cr": 20.17,
+    "surge_score": 0.63,
+    "trend_9months": [
+      {
+        "block": 1,
+        "turnover_cr": 28.5,
+        "price": 790.23
+      },
+      {
+        "block": 2,
+        "turnover_cr": 28.2,
+        "price": 750.9
+      },
+      {
+        "block": 3,
+        "turnover_cr": 30.9,
+        "price": 757.93
+      },
+      {
+        "block": 4,
+        "turnover_cr": 26.4,
+        "price": 789.05
+      },
+      {
+        "block": 5,
+        "turnover_cr": 31.6,
+        "price": 799.13
+      },
+      {
+        "block": 6,
+        "turnover_cr": 30.4,
+        "price": 778.14
+      },
+      {
+        "block": 7,
+        "turnover_cr": 34.5,
+        "price": 765.23
+      },
+      {
+        "block": 8,
+        "turnover_cr": 30.7,
+        "price": 757.86
+      },
+      {
+        "block": 9,
+        "turnover_cr": 47.3,
+        "price": 735.59
+      }
+    ]
+  },
+  {
+    "symbol": "BANKBEES",
+    "ltp": 663.12,
+    "change": -0.33,
+    "turnover_cr": 19.7,
+    "surge_score": 0.35,
+    "trend_9months": [
+      {
+        "block": 1,
+        "turnover_cr": 67.1,
+        "price": 655.76
+      },
+      {
+        "block": 2,
+        "turnover_cr": 53.8,
+        "price": 583.7
+      },
+      {
+        "block": 3,
+        "turnover_cr": 36.5,
+        "price": 572.77
+      },
+      {
+        "block": 4,
+        "turnover_cr": 35.0,
+        "price": 591.04
+      },
+      {
+        "block": 5,
+        "turnover_cr": 33.9,
+        "price": 594.89
+      },
+      {
+        "block": 6,
+        "turnover_cr": 60.0,
+        "price": 597.9
+      },
+      {
+        "block": 7,
+        "turnover_cr": 77.0,
+        "price": 578.51
+      },
+      {
+        "block": 8,
+        "turnover_cr": 67.1,
+        "price": 562.32
+      },
+      {
+        "block": 9,
+        "turnover_cr": 77.1,
+        "price": 571.84
       }
     ]
   },
@@ -602,43 +494,43 @@
     "trend_9months": [
       {
         "block": 2,
-        "turnover_cr": 54.9,
-        "price": 121.52
+        "turnover_cr": 55.9,
+        "price": 121.31
       },
       {
         "block": 3,
-        "turnover_cr": 63.1,
-        "price": 126.4
+        "turnover_cr": 62.7,
+        "price": 126.17
       },
       {
         "block": 4,
-        "turnover_cr": 72.9,
-        "price": 131.62
+        "turnover_cr": 72.2,
+        "price": 131.39
       },
       {
         "block": 5,
-        "turnover_cr": 55.3,
-        "price": 125.32
+        "turnover_cr": 57.6,
+        "price": 125.85
       },
       {
         "block": 6,
-        "turnover_cr": 59.9,
-        "price": 120.84
+        "turnover_cr": 57.5,
+        "price": 121.04
       },
       {
         "block": 7,
-        "turnover_cr": 60.2,
-        "price": 127.96
+        "turnover_cr": 62.5,
+        "price": 127.23
       },
       {
         "block": 8,
-        "turnover_cr": 72.9,
-        "price": 131.26
+        "turnover_cr": 67.6,
+        "price": 131.54
       },
       {
         "block": 9,
-        "turnover_cr": 73.6,
-        "price": 127.44
+        "turnover_cr": 74.8,
+        "price": 127.59
       }
     ]
   }
