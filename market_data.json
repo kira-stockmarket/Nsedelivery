@@ -4,52 +4,52 @@
     "ltp": 90.45,
     "change": -0.63,
     "turnover_cr": 38.75,
-    "surge_score": 3.4,
+    "surge_score": 3.38,
     "trend_9months": [
       {
         "block": 1,
-        "turnover_cr": 11.7,
-        "price": 91.81
+        "turnover_cr": 13.1,
+        "price": 91.74
       },
       {
         "block": 2,
-        "turnover_cr": 14.2,
-        "price": 90.92
+        "turnover_cr": 14.5,
+        "price": 91.11
       },
       {
         "block": 3,
-        "turnover_cr": 5.6,
-        "price": 87.89
+        "turnover_cr": 5.5,
+        "price": 87.81
       },
       {
         "block": 4,
-        "turnover_cr": 8.5,
-        "price": 92.78
+        "turnover_cr": 8.7,
+        "price": 92.59
       },
       {
         "block": 5,
-        "turnover_cr": 9.1,
-        "price": 93.57
+        "turnover_cr": 8.8,
+        "price": 93.54
       },
       {
         "block": 6,
-        "turnover_cr": 7.1,
-        "price": 95.61
+        "turnover_cr": 7.3,
+        "price": 95.51
       },
       {
         "block": 7,
-        "turnover_cr": 14.8,
-        "price": 97.43
+        "turnover_cr": 14.2,
+        "price": 97.4
       },
       {
         "block": 8,
-        "turnover_cr": 11.9,
-        "price": 102.15
+        "turnover_cr": 12.3,
+        "price": 101.7
       },
       {
         "block": 9,
-        "turnover_cr": 19.7,
-        "price": 107.01
+        "turnover_cr": 18.7,
+        "price": 106.96
       }
     ]
   },
@@ -62,48 +62,48 @@
     "trend_9months": [
       {
         "block": 1,
-        "turnover_cr": 48.8,
-        "price": 37.04
+        "turnover_cr": 48.9,
+        "price": 36.98
       },
       {
         "block": 2,
-        "turnover_cr": 53.0,
-        "price": 35.73
+        "turnover_cr": 51.3,
+        "price": 35.75
       },
       {
         "block": 3,
-        "turnover_cr": 61.9,
-        "price": 33.71
+        "turnover_cr": 64.6,
+        "price": 33.96
       },
       {
         "block": 4,
         "turnover_cr": 34.3,
-        "price": 32.05
+        "price": 31.91
       },
       {
         "block": 5,
-        "turnover_cr": 29.8,
-        "price": 34.34
+        "turnover_cr": 28.7,
+        "price": 34.3
       },
       {
         "block": 6,
-        "turnover_cr": 72.0,
-        "price": 32.99
+        "turnover_cr": 71.8,
+        "price": 33.18
       },
       {
         "block": 7,
-        "turnover_cr": 77.9,
-        "price": 30.51
+        "turnover_cr": 78.0,
+        "price": 30.52
       },
       {
         "block": 8,
-        "turnover_cr": 56.3,
-        "price": 32.12
+        "turnover_cr": 56.7,
+        "price": 32.13
       },
       {
         "block": 9,
-        "turnover_cr": 57.6,
-        "price": 32.57
+        "turnover_cr": 58.0,
+        "price": 32.34
       }
     ]
   },
@@ -116,48 +116,48 @@
     "trend_9months": [
       {
         "block": 1,
-        "turnover_cr": 15.9,
-        "price": 31.36
+        "turnover_cr": 16.0,
+        "price": 31.49
       },
       {
         "block": 2,
-        "turnover_cr": 20.7,
-        "price": 28.97
+        "turnover_cr": 19.0,
+        "price": 29.06
       },
       {
         "block": 3,
-        "turnover_cr": 11.8,
-        "price": 26.69
+        "turnover_cr": 13.2,
+        "price": 26.73
       },
       {
         "block": 4,
-        "turnover_cr": 11.8,
-        "price": 27.46
+        "turnover_cr": 12.1,
+        "price": 27.45
       },
       {
         "block": 5,
-        "turnover_cr": 10.7,
+        "turnover_cr": 10.9,
         "price": 27.35
       },
       {
         "block": 6,
-        "turnover_cr": 14.3,
-        "price": 26.8
+        "turnover_cr": 14.2,
+        "price": 26.85
       },
       {
         "block": 7,
-        "turnover_cr": 18.7,
-        "price": 25.66
+        "turnover_cr": 18.5,
+        "price": 25.73
       },
       {
         "block": 8,
-        "turnover_cr": 19.0,
-        "price": 25.12
+        "turnover_cr": 18.4,
+        "price": 25.1
       },
       {
         "block": 9,
-        "turnover_cr": 27.2,
-        "price": 23.99
+        "turnover_cr": 27.9,
+        "price": 24.1
       }
     ]
   },
@@ -170,48 +170,48 @@
     "trend_9months": [
       {
         "block": 1,
-        "turnover_cr": 190.4,
-        "price": 293.66
+        "turnover_cr": 188.5,
+        "price": 293.48
       },
       {
         "block": 2,
-        "turnover_cr": 327.4,
-        "price": 284.25
+        "turnover_cr": 331.9,
+        "price": 285.7
       },
       {
         "block": 3,
-        "turnover_cr": 214.4,
-        "price": 258.85
+        "turnover_cr": 200.4,
+        "price": 259.17
       },
       {
         "block": 4,
-        "turnover_cr": 198.2,
-        "price": 265.57
+        "turnover_cr": 215.4,
+        "price": 264.73
       },
       {
         "block": 5,
-        "turnover_cr": 136.5,
-        "price": 276.54
+        "turnover_cr": 132.9,
+        "price": 276.21
       },
       {
         "block": 6,
-        "turnover_cr": 150.1,
-        "price": 275.56
+        "turnover_cr": 150.2,
+        "price": 275.8
       },
       {
         "block": 7,
-        "turnover_cr": 208.7,
-        "price": 273.01
+        "turnover_cr": 204.6,
+        "price": 273.37
       },
       {
         "block": 8,
-        "turnover_cr": 194.1,
-        "price": 267.03
+        "turnover_cr": 195.3,
+        "price": 267.05
       },
       {
         "block": 9,
-        "turnover_cr": 261.5,
-        "price": 272.46
+        "turnover_cr": 258.0,
+        "price": 272.04
       }
     ]
   },
@@ -224,48 +224,48 @@
     "trend_9months": [
       {
         "block": 1,
-        "turnover_cr": 44.1,
-        "price": 659.92
+        "turnover_cr": 44.7,
+        "price": 659.85
       },
       {
         "block": 2,
-        "turnover_cr": 78.2,
-        "price": 624.29
+        "turnover_cr": 78.8,
+        "price": 628.68
       },
       {
         "block": 3,
-        "turnover_cr": 39.4,
-        "price": 569.31
+        "turnover_cr": 38.3,
+        "price": 569.33
       },
       {
         "block": 4,
-        "turnover_cr": 32.8,
-        "price": 580.75
+        "turnover_cr": 34.2,
+        "price": 579.19
       },
       {
         "block": 5,
-        "turnover_cr": 33.0,
-        "price": 596.22
+        "turnover_cr": 32.8,
+        "price": 596.09
       },
       {
         "block": 6,
-        "turnover_cr": 46.3,
-        "price": 595.24
+        "turnover_cr": 45.1,
+        "price": 595.17
       },
       {
         "block": 7,
-        "turnover_cr": 71.3,
-        "price": 596.74
+        "turnover_cr": 68.7,
+        "price": 597.48
       },
       {
         "block": 8,
-        "turnover_cr": 70.2,
-        "price": 560.95
+        "turnover_cr": 71.8,
+        "price": 562.54
       },
       {
         "block": 9,
-        "turnover_cr": 61.6,
-        "price": 572.18
+        "turnover_cr": 62.4,
+        "price": 570.72
       }
     ]
   },
@@ -278,48 +278,48 @@
     "trend_9months": [
       {
         "block": 1,
-        "turnover_cr": 25.4,
-        "price": 790.45
+        "turnover_cr": 25.8,
+        "price": 789.95
       },
       {
         "block": 2,
-        "turnover_cr": 29.7,
-        "price": 778.04
+        "turnover_cr": 29.2,
+        "price": 780.82
       },
       {
         "block": 3,
-        "turnover_cr": 30.2,
-        "price": 738.63
+        "turnover_cr": 28.6,
+        "price": 737.8
       },
       {
         "block": 4,
-        "turnover_cr": 26.6,
-        "price": 775.39
+        "turnover_cr": 28.3,
+        "price": 773.21
       },
       {
         "block": 5,
-        "turnover_cr": 31.4,
-        "price": 802.04
+        "turnover_cr": 31.1,
+        "price": 801.21
       },
       {
         "block": 6,
-        "turnover_cr": 26.1,
-        "price": 785.53
+        "turnover_cr": 26.0,
+        "price": 786.82
       },
       {
         "block": 7,
-        "turnover_cr": 35.5,
-        "price": 777.15
+        "turnover_cr": 35.3,
+        "price": 778.46
       },
       {
         "block": 8,
-        "turnover_cr": 31.5,
-        "price": 754.89
+        "turnover_cr": 32.0,
+        "price": 755.28
       },
       {
         "block": 9,
-        "turnover_cr": 34.8,
-        "price": 759.46
+        "turnover_cr": 33.4,
+        "price": 758.97
       }
     ]
   },
@@ -332,48 +332,48 @@
     "trend_9months": [
       {
         "block": 1,
-        "turnover_cr": 27.4,
-        "price": 106.06
+        "turnover_cr": 25.1,
+        "price": 105.92
       },
       {
         "block": 2,
-        "turnover_cr": 38.1,
-        "price": 101.49
+        "turnover_cr": 40.8,
+        "price": 102.19
       },
       {
         "block": 3,
         "turnover_cr": 16.2,
-        "price": 90.57
+        "price": 90.7
       },
       {
         "block": 4,
-        "turnover_cr": 11.1,
-        "price": 92.34
+        "turnover_cr": 11.0,
+        "price": 92.01
       },
       {
         "block": 5,
-        "turnover_cr": 21.6,
-        "price": 96.38
+        "turnover_cr": 19.5,
+        "price": 96.25
       },
       {
         "block": 6,
-        "turnover_cr": 23.2,
-        "price": 94.07
+        "turnover_cr": 24.1,
+        "price": 94.26
       },
       {
         "block": 7,
-        "turnover_cr": 31.0,
-        "price": 95.42
+        "turnover_cr": 30.4,
+        "price": 95.37
       },
       {
         "block": 8,
-        "turnover_cr": 28.2,
-        "price": 91.16
+        "turnover_cr": 29.6,
+        "price": 91.43
       },
       {
         "block": 9,
-        "turnover_cr": 33.6,
-        "price": 95.45
+        "turnover_cr": 33.1,
+        "price": 95.02
       }
     ]
   },
@@ -382,52 +382,52 @@
     "ltp": 102.81,
     "change": 1.13,
     "turnover_cr": 209.78,
-    "surge_score": 0.59,
+    "surge_score": 0.6,
     "trend_9months": [
       {
         "block": 1,
-        "turnover_cr": 324.2,
-        "price": 103.34
+        "turnover_cr": 303.6,
+        "price": 103.29
       },
       {
         "block": 2,
-        "turnover_cr": 689.3,
-        "price": 110.42
+        "turnover_cr": 705.6,
+        "price": 109.84
       },
       {
         "block": 3,
-        "turnover_cr": 231.9,
-        "price": 119.38
+        "turnover_cr": 235.3,
+        "price": 119.07
       },
       {
         "block": 4,
-        "turnover_cr": 260.2,
-        "price": 124.41
+        "turnover_cr": 257.6,
+        "price": 124.12
       },
       {
         "block": 5,
-        "turnover_cr": 394.0,
-        "price": 127.54
+        "turnover_cr": 390.3,
+        "price": 127.73
       },
       {
         "block": 6,
-        "turnover_cr": 219.2,
-        "price": 117.65
+        "turnover_cr": 226.9,
+        "price": 117.92
       },
       {
         "block": 7,
-        "turnover_cr": 342.0,
-        "price": 119.13
+        "turnover_cr": 335.8,
+        "price": 118.94
       },
       {
         "block": 8,
-        "turnover_cr": 324.8,
-        "price": 127.9
+        "turnover_cr": 312.1,
+        "price": 127.53
       },
       {
         "block": 9,
-        "turnover_cr": 396.9,
-        "price": 124.6
+        "turnover_cr": 399.1,
+        "price": 124.84
       }
     ]
   },
@@ -440,48 +440,48 @@
     "trend_9months": [
       {
         "block": 1,
-        "turnover_cr": 466.8,
-        "price": 143.8
+        "turnover_cr": 441.5,
+        "price": 143.48
       },
       {
         "block": 2,
-        "turnover_cr": 931.6,
-        "price": 162.97
+        "turnover_cr": 943.3,
+        "price": 161.68
       },
       {
         "block": 3,
-        "turnover_cr": 362.9,
-        "price": 198.26
+        "turnover_cr": 379.4,
+        "price": 196.5
       },
       {
         "block": 4,
-        "turnover_cr": 399.7,
-        "price": 217.65
+        "turnover_cr": 396.8,
+        "price": 216.94
       },
       {
         "block": 5,
-        "turnover_cr": 581.1,
-        "price": 223.76
+        "turnover_cr": 549.8,
+        "price": 223.87
       },
       {
         "block": 6,
-        "turnover_cr": 438.9,
-        "price": 209.03
+        "turnover_cr": 452.7,
+        "price": 209.61
       },
       {
         "block": 7,
-        "turnover_cr": 741.3,
-        "price": 219.34
+        "turnover_cr": 744.7,
+        "price": 218.29
       },
       {
         "block": 8,
-        "turnover_cr": 698.8,
-        "price": 245.48
+        "turnover_cr": 646.4,
+        "price": 244.48
       },
       {
         "block": 9,
-        "turnover_cr": 759.2,
-        "price": 237.4
+        "turnover_cr": 809.3,
+        "price": 237.99
       }
     ]
   },
@@ -494,48 +494,48 @@
     "trend_9months": [
       {
         "block": 1,
-        "turnover_cr": 15.3,
-        "price": 235.59
+        "turnover_cr": 15.0,
+        "price": 235.42
       },
       {
         "block": 2,
-        "turnover_cr": 18.0,
-        "price": 231.05
+        "turnover_cr": 17.9,
+        "price": 231.89
       },
       {
         "block": 3,
-        "turnover_cr": 20.2,
-        "price": 222.12
+        "turnover_cr": 19.3,
+        "price": 221.81
       },
       {
         "block": 4,
-        "turnover_cr": 17.8,
-        "price": 234.08
+        "turnover_cr": 18.8,
+        "price": 233.3
       },
       {
         "block": 5,
-        "turnover_cr": 19.5,
-        "price": 242.28
+        "turnover_cr": 19.7,
+        "price": 242.21
       },
       {
         "block": 6,
-        "turnover_cr": 17.3,
-        "price": 238.78
+        "turnover_cr": 17.1,
+        "price": 238.88
       },
       {
         "block": 7,
         "turnover_cr": 19.0,
-        "price": 235.55
+        "price": 236.02
       },
       {
         "block": 8,
-        "turnover_cr": 21.1,
-        "price": 230.97
+        "turnover_cr": 21.2,
+        "price": 231.0
       },
       {
         "block": 9,
-        "turnover_cr": 22.4,
-        "price": 229.43
+        "turnover_cr": 22.0,
+        "price": 229.54
       }
     ]
   },
@@ -548,38 +548,38 @@
     "trend_9months": [
       {
         "block": 3,
-        "turnover_cr": 57.9,
-        "price": 123.13
+        "turnover_cr": 56.9,
+        "price": 123.02
       },
       {
         "block": 4,
-        "turnover_cr": 68.8,
-        "price": 128.37
+        "turnover_cr": 69.8,
+        "price": 128.08
       },
       {
         "block": 5,
-        "turnover_cr": 66.0,
-        "price": 131.62
+        "turnover_cr": 65.6,
+        "price": 131.81
       },
       {
         "block": 6,
-        "turnover_cr": 44.3,
-        "price": 121.4
+        "turnover_cr": 45.3,
+        "price": 121.68
       },
       {
         "block": 7,
-        "turnover_cr": 68.9,
-        "price": 122.88
+        "turnover_cr": 68.3,
+        "price": 122.69
       },
       {
         "block": 8,
-        "turnover_cr": 53.8,
-        "price": 131.92
+        "turnover_cr": 53.3,
+        "price": 131.54
       },
       {
         "block": 9,
-        "turnover_cr": 75.0,
-        "price": 128.49
+        "turnover_cr": 75.4,
+        "price": 128.72
       }
     ]
   },
@@ -588,52 +588,52 @@
     "ltp": 106.32,
     "change": 1.17,
     "turnover_cr": 16.83,
-    "surge_score": 0.33,
+    "surge_score": 0.34,
     "trend_9months": [
       {
         "block": 1,
-        "turnover_cr": 35.0,
-        "price": 106.84
+        "turnover_cr": 33.0,
+        "price": 106.8
       },
       {
         "block": 2,
-        "turnover_cr": 78.0,
-        "price": 114.05
+        "turnover_cr": 79.4,
+        "price": 113.46
       },
       {
         "block": 3,
-        "turnover_cr": 32.2,
-        "price": 123.4
+        "turnover_cr": 31.3,
+        "price": 123.08
       },
       {
         "block": 4,
-        "turnover_cr": 58.9,
-        "price": 128.65
+        "turnover_cr": 58.8,
+        "price": 128.35
       },
       {
         "block": 5,
-        "turnover_cr": 50.4,
-        "price": 131.83
+        "turnover_cr": 51.4,
+        "price": 132.03
       },
       {
         "block": 6,
-        "turnover_cr": 31.2,
-        "price": 121.59
+        "turnover_cr": 31.5,
+        "price": 121.86
       },
       {
         "block": 7,
-        "turnover_cr": 48.4,
-        "price": 123.05
+        "turnover_cr": 46.3,
+        "price": 122.86
       },
       {
         "block": 8,
-        "turnover_cr": 50.0,
-        "price": 132.2
+        "turnover_cr": 49.7,
+        "price": 131.8
       },
       {
         "block": 9,
-        "turnover_cr": 68.4,
-        "price": 128.68
+        "turnover_cr": 67.8,
+        "price": 128.93
       }
     ]
   },
@@ -646,48 +646,48 @@
     "trend_9months": [
       {
         "block": 1,
-        "turnover_cr": 59.5,
-        "price": 144.11
+        "turnover_cr": 56.2,
+        "price": 143.78
       },
       {
         "block": 2,
-        "turnover_cr": 91.4,
-        "price": 162.95
+        "turnover_cr": 91.9,
+        "price": 161.69
       },
       {
         "block": 3,
-        "turnover_cr": 55.4,
-        "price": 198.19
+        "turnover_cr": 57.5,
+        "price": 196.41
       },
       {
         "block": 4,
-        "turnover_cr": 67.4,
-        "price": 217.54
+        "turnover_cr": 67.1,
+        "price": 216.84
       },
       {
         "block": 5,
-        "turnover_cr": 78.8,
-        "price": 223.73
+        "turnover_cr": 76.5,
+        "price": 223.85
       },
       {
         "block": 6,
-        "turnover_cr": 54.2,
-        "price": 209.13
+        "turnover_cr": 53.7,
+        "price": 209.71
       },
       {
         "block": 7,
-        "turnover_cr": 112.7,
-        "price": 219.43
+        "turnover_cr": 113.8,
+        "price": 218.38
       },
       {
         "block": 8,
-        "turnover_cr": 119.7,
-        "price": 245.47
+        "turnover_cr": 109.6,
+        "price": 244.53
       },
       {
         "block": 9,
-        "turnover_cr": 96.9,
-        "price": 237.54
+        "turnover_cr": 107.3,
+        "price": 238.07
       }
     ]
   }
